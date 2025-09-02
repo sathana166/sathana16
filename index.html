@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Achievements & Medals</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f6fa;
+      color: #2c3e50;
+    }
+
+    header {
+      background: #1e3799;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1000px;
+      margin: 30px auto;
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    .section h2 {
+      border-left: 5px solid #1e3799;
+      padding-left: 10px;
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    }
+
+    .card h3 {
+      margin: 0 0 10px 0;
+      color: #1e3799;
+    }
+
+    .medal {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .medal img {
+      width: 50px;
+      height: 50px;
+    }
+
+    footer {
+      background: #1e3799;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    /* Button Styling */
+    button {
+      padding: 8px 15px;
+      margin-top: 10px;
+      background: #1e3799;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #4a69bd;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🎓 My Academic Achievements & Medals
+  </header>
+
+  <div class="container">
+    <!-- Academic Achievements Section -->
+    <div class="section">
+      <h2>Academic Achievements</h2>
+
+      <div class="card">
+        <h3>Topper in Class 10 (CBSE)</h3>
+        <p>Scored 95% and received the Best Student Award in 2020.</p>
+      </div>
+
+      <div class="card">
+        <h3>Math Olympiad Winner</h3>
+        <p>Secured 1st place in the National Mathematics Olympiad, 2021.</p>
+      </div>
+    </div>
+
+    <!-- Medals Section -->
+    <div class="section">
+      <h2>Medals</h2>
+
+      <div class="card medal">
+        <img src="https://img.icons8.com/color/96/medal.png" alt="Gold Medal">
+        <div>
+          <h3>Gold Medal</h3>
+          <p>Won in Inter-School Science Quiz Competition (2022).</p>
+        </div>
+      </div>
+
+      <div class="card medal">
+        <img src="https://img.icons8.com/color/96/prize.png" alt="Silver Medal">
+        <div>
+          <h3>Silver Medal</h3>
+          <p>Secured 2nd place in State-level Coding Hackathon (2023).</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add More Button -->
+    <button onclick="addAchievement()">+ Add More Achievement</button>
+  </div>
+
+  <footer>
+    © 2025 My Portfolio | Designed with ❤️
+  </footer>
+
+  <script>
+    function addAchievement() {
+      let section = document.querySelector('.section');
+      let newCard = document.createElement('div');
+      newCard.className = 'card';
+      newCard.innerHTML = `
+        <h3>New Achievement</h3>
+        <p>Description of the new achievement...</p>
+      `;
+      section.appendChild(newCard);
+    }
+  </script>
+</body>
+</html>
